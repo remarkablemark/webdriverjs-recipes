@@ -1307,10 +1307,10 @@ chokidar@3.5.3:
   optionalDependencies:
     fsevents "~2.3.2"
 
-chromedriver@^159.0.0:
-  version "159.0.0"
-  resolved "https://registry.yarnpkg.com/chromedriver/-/chromedriver-159.0.0.tgz#41c0c5cdb92d817c161c9f26c5587595b181daa3"
-  integrity sha512-IJzc6RSTWD3aHwrA13dIPuaXoHvdFGtDeq2/e6mKoBZ769eaCx9PMi7gYpuiTwlnPWAL+RiGvV5lv+jilIVy9w==
+chromedriver@^159.0.2:
+  version "159.0.2"
+  resolved "https://registry.yarnpkg.com/chromedriver/-/chromedriver-159.0.2.tgz#3fc56a6d19c0e27ee612b7863bacdba19cea1e73"
+  integrity sha512-zvLJ++ZGXD/5ZLeSMDDJlLg5ynAVGtfETd+WdqWOyYQXMe+8CXyxzO5NDfkHwi3b1UZ+HXG77Lt8CmA+G3ZtUg==
   dependencies:
     "@testim/chrome-version" "^1.1.4"
     adm-zip "^0.6.0"
